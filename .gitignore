@@ -1,0 +1,16 @@
+# 构建产物
+build/
+dist/
+*.exe
+*.zip
+
+# 运行时生成的本地配置（伪装成记事本设置，含最高分）
+config.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# QA 截图与临时输出（自己本地看，不入库）
+_qa/*.png
+_qa/_out.txt
